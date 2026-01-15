@@ -20,7 +20,6 @@ export default function Router() {
           <Dashboard />
         </ProtectedRoute>
       } />
-      
       <Route path="dashboard/users" element={
         <ProtectedRoute>
           <UsersList />
