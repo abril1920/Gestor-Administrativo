@@ -11,6 +11,7 @@ const AuthController = {
     async login(req,res){
         try {
             const {mail, password} = req.body;
+            console.log("BODY:", req.body);
 
             if (!mail || !password) {
                 return res.status(400).json({ error: "Campos requeridos" });
@@ -19,6 +20,7 @@ const AuthController = {
             const user = await UserModel.findById({mail});
             
             if (!user) {
+                console.log("Usuario no encontrado para:", mail);
                 return res.status(400).json({error: "Usuario no encontrado"});
             }
             const isMatch = await bcrypt.compare(password, user.password);

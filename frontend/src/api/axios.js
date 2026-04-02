@@ -23,9 +23,9 @@ api.interceptors.request.use(
 
 export default api;
 
-// Interceptor - Funcion que permite interceptar y modificar peticiones HTTP o respuestas antes de que seanm envi adas o manejadas por tu aplicacion
-// Intercepetor.reques.use Registra una funcion que se ejecuta antes de enviar cada peticion HTTP hehca con api
-// Config - Objeto de confgiguracion de la peticion que acios va a enviar. Contiene url, method, headers, data, params,etc
+// Interceptor - Funcion que permite interceptar y modificar peticiones HTTP o respuestas antes de que sean enviadas o manejadas por tu aplicacion
+// Intercepetor.request.use Registra una funcion que se ejecuta antes de enviar cada peticion HTTP hehca con api
+// Config - Objeto de confgiguracion de la peticion que axios va a enviar. Contiene url, method, headers, data, params,etc
 //localstorage.getItem("token") Lee del localstorage el valor almacenado bajo la clave token donde normalmente se guarda el JWT o token de acceso 
 // si existe el token, se sobre escirbe la cabecera Authorization con el formato standar Bearer ${token}
 
